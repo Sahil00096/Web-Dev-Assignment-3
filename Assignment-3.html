@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third Lab Test</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: aliceblue;
+        }
+
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            min-height: 80vh;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #e8f0fe;
+        }
+
+        .profilecard {
+            width: 25rem;
+            padding: 25px;
+            text-align: center;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        .profilecard p {
+            font-size: 1em;
+        }
+
+        .profilecard h2 {
+            font-size: 2rem;
+        }
+
+        img {
+            width: 30%;
+            border-radius: 50%;
+        }
+
+        .profilecard button {
+            padding: 0.8em 1.5em;
+            background-color: blanchedalmond;
+            color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .flexlayout {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 30px auto;
+            width: 90%;
+            
+        }
+
+        .header {
+            background-color: lightblue;
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+
+        }
+
+        .footer {
+            background-color: rgb(206, 176, 206);
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .flex-middle {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            min-height: 150px;
+        }
+
+        .sidebar {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            background-color: lightcoral;
+
+        }
+
+        .contentarea {
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content1 ,.content2 {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+
+        }
+
+        .content1 {
+            background-color: #92e4af;
+        }
+
+        .content2 {
+            background-color: #dfb376;
+        }
+
+        .grid-layout {
+            display: grid;
+            padding: 25px;
+            margin: 30px auto;
+            width: 90%;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto auto auto auto;
+            border-radius: 10px;
+            background-color: white;
+            gap: 10px;
+
+        }
+
+        .grid-layout div {
+            padding: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+        }
+
+         .grid-header {
+            background-color:#dbeafe;
+            grid-column: 1/4;
+        }
+
+        .grid-sidebar {
+            grid-column: 1/2;
+            background-color: #fce0e0;
+        }
+
+        .main-content{
+            grid-column: 2/4;
+            background-color: #d9f3e2;
+        }
+
+        .box1 {
+            background-color: #ffedcc;
+        }
+
+        .box2 {
+            background-color: #eadcff;
+        }
+
+        .box3 {
+            background-color: #d5f3f2;
+        }
+
+        .grid-footer {
+            background-color: rgb(206, 176, 206);
+            grid-column: 1/4;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Third Lab Test</h1>
+    <h2>Profile Dashboard</h2>
+    <section class="container">
+        <div class="profilecard">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfWnyk9GWP3WrUuJrj7qvFUwMnbo9NGxVLyz6C4tsLeA&s=10"
+                alt="profile-pic">
+            <h2>Sahil Kumar</h2>
+            <p>B.Tech CSE Data Science Student</p>
+            <p>Welcome to my Profile Dashboard</p>
+            <button>View Profile</button>
+        </div>
+    </section>
+
+
+    <h2>FlexBox Layout</h2>
+    <section class="flexlayout">
+        <div class="header">Header</div>
+        <div class="flex-middle">
+            <div class="sidebar">Sidebar</div>
+            <div class="contentarea">
+                <div class="content1">Content 1</div>
+                <div class="content2">Content 2</div>
+            </div>
+        </div>
+        <div class="footer">Footer</div>
+    </section>
+
+
+    <h2>CSS Grid Layout</h2>
+    <section class="grid-layout">
+        <div class="grid-header">Header</div>
+        <div class="grid-sidebar">Sidebar</div>
+        <div class="main-content">Main Content</div>
+        <div class="box1">Box 1</div>
+        <div class="box2">Box 2</div>
+        <div class="box3">Box 3</div>
+        <div class="grid-footer">Footer</div>
+    </section>
+</body>
+
+</html>
